@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.18.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "form-customizer-sample",
+    "libraryId": "0f5b7357-80d4-4816-a00b-d5d99142277e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "form-customizer-sample",
+    "solutionShortDescription": "form-customizer-sample description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "FormCustomizer"
+  }
+}
